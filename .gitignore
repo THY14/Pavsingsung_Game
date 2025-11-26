@@ -1,0 +1,32 @@
+# Ignore IDE folders
+.vscode/
+.idea/
+
+# Ignore Unity generated folders
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Build/
+Builds/
+
+# Ignore Unity auto-generated files
+*.csproj
+*.pidb
+*.suo
+*.user
+*.unityproj
+*.dll
+*.exe
+*.apk
+*.aab
+*.mdb
+
+# Ignore Visual Studio cache
+.vs/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
